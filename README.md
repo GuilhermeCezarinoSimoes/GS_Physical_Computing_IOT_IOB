@@ -9,7 +9,6 @@
 
 [![NEXUS Guard - Demonstração](https://img.shields.io/badge/YouTube-Assistir%20Demo-red?logo=youtube)](https://youtu.be/rBBK07hoVzU?si=6wrWmE2MAyfO70pQ)
 
-> Substitua o link acima pelo link do vídeo no YouTube após a gravação.
 
 ---
 
