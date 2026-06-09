@@ -125,9 +125,9 @@ python main.py
 
 | Nome | RM |
 |---|---|
-| Fabrini | — |
-| Cezar (Guilherme Cezarino Simoes) | — |
-| Rodrigo | — |
+| Fabrini Araujo | 557813 |
+| Guilherme Cezarino Simoes | 557724 |
+| Rodrigo Leme | 550266 |
 
 ---
 
