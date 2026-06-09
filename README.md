@@ -5,6 +5,14 @@
 
 ---
 
+## Demonstração em Vídeo
+
+[![NEXUS Guard - Demonstração](https://img.shields.io/badge/YouTube-Assistir%20Demo-red?logo=youtube)](https://link-do-video-aqui)
+
+> Substitua o link acima pelo link do vídeo no YouTube após a gravação.
+
+---
+
 ## Descrição da Solução
 
 O **NEXUS Guard** é o módulo de **Internet of Bodies (IoB)** do ecossistema **NEXUS** — sistema operacional desenvolvido para gerenciar bases de operação em ambientes extremos (Antártida, plataformas offshore, bases espaciais e militares).
